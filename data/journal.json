@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 42.66,
-  "lastChecked": "2026-12-28 02:13 (سلێمانی)",
+  "lastSpot": 42.52,
+  "lastChecked": "2026-12-28 02:41 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -28,7 +28,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798411477477,
+    "fetchedAt": 1798414886667,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -41,8 +41,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 02:13",
-    "basis": -0.23,
+    "updatedAt": "2026-12-28 02:41",
+    "basis": -0.285,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -83,11 +83,11 @@
       "candles": {
         "trendKu": "بەرەو سەرەوە ↗",
         "trendCode": "BULLISH",
-        "rsi15": 43,
+        "rsi15": 48,
         "atr1h": 0.31,
         "c15m": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "کاندڵی سەوزی بەهێز",
+          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": false
         },
@@ -138,7 +138,7 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 44,
+        "rsi1d": 43,
         "rsi4h": 72,
         "atr1d": 1.29,
         "c4h": {
