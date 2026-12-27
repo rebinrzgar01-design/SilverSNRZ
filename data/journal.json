@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "lastSpot": 42.62,
-  "lastChecked": "2026-12-27 23:41 (سلێمانی)",
+  "lastChecked": "2026-12-28 00:13 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -28,7 +28,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798404063379,
+    "fetchedAt": 1798405990906,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -41,37 +41,37 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-27 23:41",
+    "updatedAt": "2026-12-28 00:13",
     "basis": -0.12,
     "newsBlocked": false,
     "daily": {
       "zones": [
         {
-          "price": 42.27,
-          "low": 42.19,
-          "high": 42.35,
+          "price": 42.88,
+          "low": 42.8,
+          "high": 42.96,
+          "label": "بەرگریی 1H",
+          "role": "RESISTANCE"
+        },
+        {
+          "price": 42.22,
+          "low": 42.14,
+          "high": 42.3,
           "label": "بەرگریی 1H",
           "role": "SUPPORT"
         },
         {
-          "price": 41.87,
-          "low": 41.79,
-          "high": 41.95,
-          "label": "بەرگریی 1H (+1 بەهێزتر)",
-          "role": "SUPPORT"
-        },
-        {
-          "price": 41.69,
-          "low": 41.61,
-          "high": 41.77,
-          "label": "PDH (لووتکەی دوێنێ) (+1 بەهێزتر)",
+          "price": 41.72,
+          "low": 41.64,
+          "high": 41.8,
+          "label": "پاڵپشتیی 1H (+1 بەهێزتر)",
           "role": "SUPPORT"
         },
         {
           "price": 41.5,
           "low": 41.42,
           "high": 41.58,
-          "label": "Pivot (ناوەندی دوێنێ) (+2 بەهێزتر)",
+          "label": "R1 (بەرگریی دوێنێ) (+1 بەهێزتر)",
           "role": "SUPPORT"
         }
       ],
@@ -170,34 +170,34 @@
     ]
   },
   "lockedZones": {
-    "dailyDate": "2026-12-27",
+    "dailyDate": "2026-12-28",
     "daily": [
       {
-        "price": 42.27,
-        "low": 42.19,
-        "high": 42.35,
+        "price": 42.88,
+        "low": 42.8,
+        "high": 42.96,
+        "label": "بەرگریی 1H",
+        "role": "RESISTANCE"
+      },
+      {
+        "price": 42.22,
+        "low": 42.14,
+        "high": 42.3,
         "label": "بەرگریی 1H",
         "role": "SUPPORT"
       },
       {
-        "price": 41.87,
-        "low": 41.79,
-        "high": 41.95,
-        "label": "بەرگریی 1H (+1 بەهێزتر)",
-        "role": "SUPPORT"
-      },
-      {
-        "price": 41.69,
-        "low": 41.61,
-        "high": 41.77,
-        "label": "PDH (لووتکەی دوێنێ) (+1 بەهێزتر)",
+        "price": 41.72,
+        "low": 41.64,
+        "high": 41.8,
+        "label": "پاڵپشتیی 1H (+1 بەهێزتر)",
         "role": "SUPPORT"
       },
       {
         "price": 41.5,
         "low": 41.42,
         "high": 41.58,
-        "label": "Pivot (ناوەندی دوێنێ) (+2 بەهێزتر)",
+        "label": "R1 (بەرگریی دوێنێ) (+1 بەهێزتر)",
         "role": "SUPPORT"
       }
     ],
