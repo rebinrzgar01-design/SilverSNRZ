@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "lastSpot": 42.62,
-  "lastChecked": "2026-12-27 08:30 (سلێمانی)",
+  "lastChecked": "2026-12-27 09:09 (سلێمانی)",
   "lastReportDate": "2026-12-26",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -28,44 +28,20 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798349427931,
+    "fetchedAt": 1798351788911,
     "events": [
       {
-        "title": "CB Consumer Confidence",
-        "impact": "Medium",
-        "forecast": "101.6",
-        "previous": "103.3",
-        "actual": "-",
-        "ts": 1797951600000
-      },
-      {
-        "title": "Core PCE Price Index m/m",
+        "title": "FOMC Meeting Minutes",
         "impact": "High",
-        "forecast": "0.2%",
-        "previous": "0.3%",
+        "forecast": "-",
+        "previous": "-",
         "actual": "-",
-        "ts": 1798032600000
-      },
-      {
-        "title": "Final GDP q/q",
-        "impact": "High",
-        "forecast": "4.3%",
-        "previous": "4.3%",
-        "actual": "-",
-        "ts": 1798032600000
-      },
-      {
-        "title": "Final GDP Price Index q/q",
-        "impact": "Medium",
-        "forecast": "1.9%",
-        "previous": "1.9%",
-        "actual": "-",
-        "ts": 1798032600000
+        "ts": 1798657200000
       }
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-27 08:30",
+    "updatedAt": "2026-12-27 09:09",
     "basis": -0.12,
     "newsBlocked": false,
     "daily": {
