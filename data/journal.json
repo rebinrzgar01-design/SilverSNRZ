@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "lastSpot": 42.62,
-  "lastChecked": "2026-12-27 21:24 (سلێمانی)",
+  "lastChecked": "2026-12-27 22:10 (سلێمانی)",
   "lastReportDate": "2026-12-26",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -28,7 +28,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798394162740,
+    "fetchedAt": 1798398610873,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -41,7 +41,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-27 21:24",
+    "updatedAt": "2026-12-27 22:10",
     "basis": -0.12,
     "newsBlocked": false,
     "daily": {
@@ -155,7 +155,19 @@
         }
       }
     },
-    "news": []
+    "news": [
+      {
+        "title": "FOMC Meeting Minutes",
+        "impact": "High",
+        "forecast": "-",
+        "previous": "-",
+        "actual": "-",
+        "silverImpact": "WAIT",
+        "dateStr": "12-30",
+        "timeStr": "22:00",
+        "ts": 1798657200000
+      }
+    ]
   },
   "lockedZones": {
     "dailyDate": "2026-12-27",
