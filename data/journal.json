@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "lastSpot": 42.62,
-  "lastChecked": "2026-12-27 09:57 (سلێمانی)",
+  "lastChecked": "2026-12-27 10:44 (سلێمانی)",
   "lastReportDate": "2026-12-26",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -28,7 +28,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798354657302,
+    "fetchedAt": 1798357469503,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -41,7 +41,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-27 09:57",
+    "updatedAt": "2026-12-27 10:44",
     "basis": -0.12,
     "newsBlocked": false,
     "daily": {
