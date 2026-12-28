@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 41.77,
-  "lastChecked": "2026-12-28 11:59 (سلێمانی)",
+  "lastSpot": 41.8,
+  "lastChecked": "2026-12-28 12:58 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -55,7 +55,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798448346715,
+    "fetchedAt": 1798451931902,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -68,8 +68,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 11:59",
-    "basis": -0.23,
+    "updatedAt": "2026-12-28 12:58",
+    "basis": -0.14,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -110,17 +110,17 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 41,
-        "atr1h": 0.4,
+        "rsi15": 33,
+        "atr1h": 0.39,
         "c15m": {
-          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
-          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
-          "bull": false,
-          "bear": true
-        },
-        "c1h": {
           "nameKu": "کاندڵی سەوزی بەهێز",
           "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
+          "bull": false,
+          "bear": false
+        },
+        "c1h": {
+          "nameKu": "کاندڵی بێلایان",
+          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
           "bear": false
         }
@@ -166,7 +166,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 40,
-        "rsi4h": 53,
+        "rsi4h": 52,
         "atr1d": 1.29,
         "c4h": {
           "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
