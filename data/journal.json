@@ -1,10 +1,24 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 42.02,
-  "lastChecked": "2026-12-28 05:16 (سلێمانی)",
+  "lastSpot": 41.75,
+  "lastChecked": "2026-12-28 06:02 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
-  "dailySignals": [],
+  "dailySignals": [
+    {
+      "id": 1798426923323,
+      "time": "06:02",
+      "side": "SELL",
+      "pct": 76,
+      "entry": 41.75,
+      "target": 40.85,
+      "stopPrice": 42.47,
+      "profitLabel": "+$29/kg",
+      "status": "PENDING",
+      "hitTime": null,
+      "telegramMessageId": null
+    }
+  ],
   "weeklySignals": [],
   "prevArchive": [
     {
@@ -28,7 +42,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798424172603,
+    "fetchedAt": 1798426923230,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -41,8 +55,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 05:16",
-    "basis": -0.215,
+    "updatedAt": "2026-12-28 06:02",
+    "basis": -0.205,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -76,26 +90,26 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT",
-        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
-        "inZone": false
+        "verdict": "BREAKDOWN_SELL",
+        "verdictKu": "هێزی شکان بەرەو خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
+        "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 34,
-        "atr1h": 0.38,
+        "rsi15": 28,
+        "atr1h": 0.4,
         "c15m": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
+          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
           "bull": false,
-          "bear": false
+          "bear": true
         },
         "c1h": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
+          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
           "bull": false,
-          "bear": false
+          "bear": true
         }
       }
     },
@@ -131,15 +145,15 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT",
-        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
-        "inZone": false
+        "verdict": "WAIT_CONFIRM",
+        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 41,
-        "rsi4h": 58,
+        "rsi1d": 40,
+        "rsi4h": 54,
         "atr1d": 1.29,
         "c4h": {
           "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
