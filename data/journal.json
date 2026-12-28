@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 41.91,
-  "lastChecked": "2026-12-29 01:25 (سلێمانی)",
+  "lastSpot": 41.89,
+  "lastChecked": "2026-12-29 02:10 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -60,7 +60,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798496753346,
+    "fetchedAt": 1798499446465,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -81,8 +81,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 01:25",
-    "basis": -0.19,
+    "updatedAt": "2026-12-29 02:10",
+    "basis": -0.175,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -123,17 +123,17 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 76,
-        "atr1h": 0.22,
+        "rsi15": 70,
+        "atr1h": 0.2,
         "c15m": {
-          "nameKu": "کاندڵی سەوزی بەهێز",
-          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": false
         }
@@ -178,7 +178,7 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 41,
+        "rsi1d": 40,
         "rsi4h": 58,
         "atr1d": 1.29,
         "c4h": {
