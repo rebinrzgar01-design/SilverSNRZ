@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 42.08,
-  "lastChecked": "2026-12-28 07:53 (سلێمانی)",
+  "lastSpot": 41.97,
+  "lastChecked": "2026-12-28 08:45 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -55,7 +55,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798433594314,
+    "fetchedAt": 1798436709028,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -68,8 +68,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 07:53",
-    "basis": -0.155,
+    "updatedAt": "2026-12-28 08:45",
+    "basis": -0.03,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -85,7 +85,7 @@
           "low": 42.14,
           "high": 42.3,
           "label": "بەرگریی 1H",
-          "role": "SUPPORT"
+          "role": "RESISTANCE"
         },
         {
           "price": 41.72,
@@ -103,26 +103,26 @@
         }
       ],
       "confirmation": {
-        "verdict": "REJECTION_BUY",
-        "verdictKu": "هێزی گەڕانەوە بۆ سەرەوە زیاترە (کۆنفێرمەیشنی کڕین ✓)",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
-        "trendKu": "بەرەو سەرەوە ↗",
-        "trendCode": "BULLISH",
-        "rsi15": 34,
-        "atr1h": 0.39,
+        "trendKu": "بەرەو خوارەوە ↘",
+        "trendCode": "BEARISH",
+        "rsi15": 41,
+        "atr1h": 0.4,
         "c15m": {
-          "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
-          "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
-          "bull": true,
-          "bear": false
+          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
+          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
+          "bull": false,
+          "bear": true
         },
         "c1h": {
-          "nameKu": "قوتدانی کڕیاران (Bull Engulf)",
-          "simpleKu": "کاندڵێکی سەوزی گەورە فرۆشیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ کڕین.",
-          "bull": true,
-          "bear": false
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "bull": false,
+          "bear": true
         }
       }
     },
@@ -165,8 +165,8 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 41,
-        "rsi4h": 59,
+        "rsi1d": 40,
+        "rsi4h": 56,
         "atr1d": 1.29,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
