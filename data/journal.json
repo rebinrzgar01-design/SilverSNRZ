@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 41.97,
-  "lastChecked": "2026-12-28 08:45 (سلێمانی)",
+  "lastSpot": 42.01,
+  "lastChecked": "2026-12-28 09:39 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -55,7 +55,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798436709028,
+    "fetchedAt": 1798439940947,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -68,8 +68,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 08:45",
-    "basis": -0.03,
+    "updatedAt": "2026-12-28 09:39",
+    "basis": -0.205,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -108,21 +108,21 @@
         "inZone": false
       },
       "candles": {
-        "trendKu": "بەرەو خوارەوە ↘",
-        "trendCode": "BEARISH",
-        "rsi15": 41,
-        "atr1h": 0.4,
+        "trendKu": "بەرەو سەرەوە ↗",
+        "trendCode": "BULLISH",
+        "rsi15": 71,
+        "atr1h": 0.38,
         "c15m": {
-          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
-          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
-          "bull": false,
-          "bear": true
+          "nameKu": "قوتدانی کڕیاران (Bull Engulf)",
+          "simpleKu": "کاندڵێکی سەوزی گەورە فرۆشیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ کڕین.",
+          "bull": true,
+          "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "کاندڵی بێلایان",
+          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
-          "bear": true
+          "bear": false
         }
       }
     },
@@ -165,8 +165,8 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 40,
-        "rsi4h": 56,
+        "rsi1d": 41,
+        "rsi4h": 58,
         "atr1d": 1.29,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
