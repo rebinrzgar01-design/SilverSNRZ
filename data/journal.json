@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 42.82,
-  "lastChecked": "2026-12-28 04:16 (سلێمانی)",
+  "lastSpot": 42.02,
+  "lastChecked": "2026-12-28 05:16 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -28,7 +28,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798420568543,
+    "fetchedAt": 1798424172603,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -41,8 +41,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 04:16",
-    "basis": -0.15,
+    "updatedAt": "2026-12-28 05:16",
+    "basis": -0.215,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -58,7 +58,7 @@
           "low": 42.14,
           "high": 42.3,
           "label": "بەرگریی 1H",
-          "role": "SUPPORT"
+          "role": "RESISTANCE"
         },
         {
           "price": 41.72,
@@ -76,25 +76,25 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
-        "trendKu": "بەرەو سەرەوە ↗",
-        "trendCode": "BULLISH",
-        "rsi15": 58,
-        "atr1h": 0.34,
+        "trendKu": "بەرەو خوارەوە ↘",
+        "trendCode": "BEARISH",
+        "rsi15": 34,
+        "atr1h": 0.38,
         "c15m": {
-          "nameKu": "پشتڕاستکردنەوەی سەوز",
-          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
-          "bull": true,
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "bull": false,
           "bear": false
         },
         "c1h": {
-          "nameKu": "پشتڕاستکردنەوەی سەوز",
-          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
-          "bull": true,
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "bull": false,
           "bear": false
         }
       }
@@ -138,8 +138,8 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 44,
-        "rsi4h": 68,
+        "rsi1d": 41,
+        "rsi4h": 58,
         "atr1d": 1.29,
         "c4h": {
           "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
