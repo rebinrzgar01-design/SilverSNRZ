@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 41.71,
-  "lastChecked": "2026-12-28 15:32 (سلێمانی)",
+  "lastSpot": 41.72,
+  "lastChecked": "2026-12-28 16:44 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -55,8 +55,16 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798461140989,
+    "fetchedAt": 1798465464950,
     "events": [
+      {
+        "title": "President Trump Speaks",
+        "impact": "Medium",
+        "forecast": "-",
+        "previous": "-",
+        "actual": "-",
+        "ts": 1798468200000
+      },
       {
         "title": "FOMC Meeting Minutes",
         "impact": "High",
@@ -68,8 +76,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 15:32",
-    "basis": -0.185,
+    "updatedAt": "2026-12-28 16:44",
+    "basis": -0.135,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -110,11 +118,11 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 45,
-        "atr1h": 0.39,
+        "rsi15": 47,
+        "atr1h": 0.37,
         "c15m": {
-          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
-          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "nameKu": "کاندڵی سەوزی بەهێز",
+          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
           "bull": true,
           "bear": false
         },
@@ -166,7 +174,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 40,
-        "rsi4h": 58,
+        "rsi4h": 57,
         "atr1d": 1.29,
         "c4h": {
           "nameKu": "قوتدانی کڕیاران (Bull Engulf)",
@@ -183,6 +191,17 @@
       }
     },
     "news": [
+      {
+        "title": "President Trump Speaks",
+        "impact": "Medium",
+        "forecast": "-",
+        "previous": "-",
+        "actual": "-",
+        "silverImpact": "WAIT",
+        "dateStr": "12-28",
+        "timeStr": "17:30",
+        "ts": 1798468200000
+      },
       {
         "title": "FOMC Meeting Minutes",
         "impact": "High",
