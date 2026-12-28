@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 41.84,
-  "lastChecked": "2026-12-29 00:44 (سلێمانی)",
+  "lastSpot": 41.91,
+  "lastChecked": "2026-12-29 01:25 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -60,7 +60,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798494271487,
+    "fetchedAt": 1798496753346,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -81,8 +81,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 00:44",
-    "basis": -0.205,
+    "updatedAt": "2026-12-29 01:25",
+    "basis": -0.19,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -123,19 +123,19 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 71,
+        "rsi15": 76,
         "atr1h": 0.22,
         "c15m": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "کاندڵی سەوزی بەهێز",
+          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": false
         },
         "c1h": {
-          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
-          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
+          "nameKu": "کاندڵی بێلایان",
+          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
-          "bear": true
+          "bear": false
         }
       }
     },
@@ -171,14 +171,14 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 40,
+        "rsi1d": 41,
         "rsi4h": 58,
         "atr1d": 1.29,
         "c4h": {
