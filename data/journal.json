@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 42.52,
-  "lastChecked": "2026-12-28 02:41 (سلێمانی)",
+  "lastSpot": 42.38,
+  "lastChecked": "2026-12-28 03:12 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -28,7 +28,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798414886667,
+    "fetchedAt": 1798416728557,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -41,8 +41,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 02:41",
-    "basis": -0.285,
+    "updatedAt": "2026-12-28 03:12",
+    "basis": -0.14,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -83,17 +83,17 @@
       "candles": {
         "trendKu": "بەرەو سەرەوە ↗",
         "trendCode": "BULLISH",
-        "rsi15": 48,
+        "rsi15": 33,
         "atr1h": 0.31,
         "c15m": {
-          "nameKu": "کاندڵی سەوزی بەهێز",
-          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "کاندڵی بێلایان",
+          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
           "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "کاندڵی بێلایان",
+          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
           "bear": false
         }
@@ -138,14 +138,14 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 43,
-        "rsi4h": 72,
+        "rsi1d": 42,
+        "rsi4h": 63,
         "atr1d": 1.29,
         "c4h": {
-          "nameKu": "پشتڕاستکردنەوەی سەوز",
-          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
-          "bull": true,
-          "bear": false
+          "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
+          "simpleKu": "کاندڵێکی سووری گەورە کڕیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ فرۆشتن.",
+          "bull": false,
+          "bear": true
         },
         "c1d": {
           "nameKu": "پشتڕاستکردنەوەی سەوز",
