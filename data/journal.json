@@ -1,10 +1,23 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 41.71,
-  "lastChecked": "2026-12-28 06:54 (سلێمانی)",
+  "lastSpot": 42.08,
+  "lastChecked": "2026-12-28 07:53 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
+    {
+      "id": 1798433594479,
+      "time": "07:53",
+      "side": "BUY",
+      "pct": 78,
+      "entry": 42.08,
+      "target": 42.98,
+      "stopPrice": 41.37,
+      "profitLabel": "+$29/kg",
+      "status": "PENDING",
+      "hitTime": null,
+      "telegramMessageId": null
+    },
     {
       "id": 1798426923323,
       "time": "06:02",
@@ -42,7 +55,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798430091426,
+    "fetchedAt": 1798433594314,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -55,8 +68,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 06:54",
-    "basis": -0.24,
+    "updatedAt": "2026-12-28 07:53",
+    "basis": -0.155,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -72,7 +85,7 @@
           "low": 42.14,
           "high": 42.3,
           "label": "بەرگریی 1H",
-          "role": "RESISTANCE"
+          "role": "SUPPORT"
         },
         {
           "price": 41.72,
@@ -90,26 +103,26 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "verdict": "REJECTION_BUY",
+        "verdictKu": "هێزی گەڕانەوە بۆ سەرەوە زیاترە (کۆنفێرمەیشنی کڕین ✓)",
         "inZone": true
       },
       "candles": {
-        "trendKu": "بەرەو خوارەوە ↘",
-        "trendCode": "BEARISH",
-        "rsi15": 26,
+        "trendKu": "بەرەو سەرەوە ↗",
+        "trendCode": "BULLISH",
+        "rsi15": 34,
         "atr1h": 0.39,
         "c15m": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
-          "bull": false,
+          "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
+          "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
+          "bull": true,
           "bear": false
         },
         "c1h": {
-          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
-          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
-          "bull": false,
-          "bear": true
+          "nameKu": "قوتدانی کڕیاران (Bull Engulf)",
+          "simpleKu": "کاندڵێکی سەوزی گەورە فرۆشیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ کڕین.",
+          "bull": true,
+          "bear": false
         }
       }
     },
@@ -145,19 +158,19 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 40,
-        "rsi4h": 53,
+        "rsi1d": 41,
+        "rsi4h": 59,
         "atr1d": 1.29,
         "c4h": {
-          "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
-          "simpleKu": "کاندڵێکی سووری گەورە کڕیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ فرۆشتن.",
+          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
+          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
           "bull": false,
           "bear": true
         },
