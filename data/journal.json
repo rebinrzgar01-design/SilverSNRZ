@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "lastSpot": 41.66,
-  "lastChecked": "2026-12-28 21:52 (سلێمانی)",
+  "lastSpot": 41.88,
+  "lastChecked": "2026-12-28 22:40 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -55,7 +55,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798483969924,
+    "fetchedAt": 1798486843925,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -76,8 +76,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-28 21:52",
-    "basis": -0.2,
+    "updatedAt": "2026-12-28 22:40",
+    "basis": -0.075,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -111,26 +111,26 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 39,
-        "atr1h": 0.27,
+        "rsi15": 57,
+        "atr1h": 0.25,
         "c15m": {
-          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
-          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
-          "bull": true,
-          "bear": true
-        },
-        "c1h": {
           "nameKu": "کاندڵی بێلایان",
           "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
           "bear": false
+        },
+        "c1h": {
+          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
+          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
+          "bull": false,
+          "bear": true
         }
       }
     },
@@ -166,15 +166,15 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 40,
-        "rsi4h": 54,
+        "rsi4h": 56,
         "atr1d": 1.29,
         "c4h": {
           "nameKu": "پشتڕاستکردنەوەی سەوز",
