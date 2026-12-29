@@ -1,42 +1,61 @@
 {
-  "date": "2026-12-29",
-  "lastSpot": 41.13,
-  "lastChecked": "2026-12-29 23:18 (سلێمانی)",
-  "lastReportDate": "2026-12-29",
+  "date": "2026-12-30",
+  "lastSpot": 41.18,
+  "lastChecked": "2026-12-30 00:05 (سلێمانی)",
+  "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
-  "dailySignals": [
-    {
-      "id": 1798513603076,
-      "time": "06:06",
-      "side": "BUY",
-      "pct": 76,
-      "entry": 42.33,
-      "target": 42.7,
-      "stopPrice": 41.86,
-      "profitLabel": "+$12/kg",
-      "status": "CANCELLED",
-      "hitTime": null,
-      "telegramMessageId": 5,
-      "cancelTime": "19:07",
-      "cancelPrice": 41.62
-    }
-  ],
+  "dailySignals": [],
   "weeklySignals": [
     {
-      "id": 1798563443586,
-      "time": "19:57",
+      "id": 1798578313557,
+      "time": "00:05",
       "side": "SELL",
       "pct": 82,
-      "entry": 41.47,
-      "target": 40.07,
-      "stopPrice": 42.97,
+      "entry": 41.18,
+      "target": 39.78,
+      "stopPrice": 42.68,
       "profitLabel": "+$45/kg",
       "status": "PENDING",
       "hitTime": null,
-      "telegramMessageId": 7
+      "telegramMessageId": 12
     }
   ],
   "prevArchive": [
+    {
+      "date": "2026-12-29",
+      "dailySignals": [
+        {
+          "id": 1798513603076,
+          "time": "06:06",
+          "side": "BUY",
+          "pct": 76,
+          "entry": 42.33,
+          "target": 42.7,
+          "stopPrice": 41.86,
+          "profitLabel": "+$12/kg",
+          "status": "CANCELLED",
+          "hitTime": null,
+          "telegramMessageId": 5,
+          "cancelTime": "19:07",
+          "cancelPrice": 41.62
+        }
+      ],
+      "weeklySignals": [
+        {
+          "id": 1798563443586,
+          "time": "19:57",
+          "side": "SELL",
+          "pct": 82,
+          "entry": 41.47,
+          "target": 40.07,
+          "stopPrice": 42.97,
+          "profitLabel": "+$45/kg",
+          "status": "PENDING",
+          "hitTime": null,
+          "telegramMessageId": 7
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "dailySignals": [
@@ -90,7 +109,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798575507495,
+    "fetchedAt": 1798578313354,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -111,50 +130,50 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 23:18",
-    "basis": -0.145,
+    "updatedAt": "2026-12-30 00:05",
+    "basis": -0.17,
     "newsBlocked": false,
     "daily": {
       "zones": [
         {
-          "price": 42.22,
-          "low": 42.14,
-          "high": 42.3,
-          "label": "بەرگریی 1H (+5 بەهێزتر)",
+          "price": 41.6,
+          "low": 41.51,
+          "high": 41.69,
+          "label": "پاڵپشتیی 1H (V.S)",
           "role": "RESISTANCE"
         },
         {
-          "price": 41.94,
-          "low": 41.86,
-          "high": 42.02,
-          "label": "بەرگریی 1H",
+          "price": 41.42,
+          "low": 41.33,
+          "high": 41.51,
+          "label": "S1 (پاڵپشتیی دوێنێ) (+5 بەهێزتر)",
           "role": "RESISTANCE"
         },
         {
-          "price": 41.7,
-          "low": 41.62,
-          "high": 41.78,
-          "label": "پاڵپشتیی 1H ↻ SBR",
-          "role": "RESISTANCE"
+          "price": 41.06,
+          "low": 40.97,
+          "high": 41.15,
+          "label": "V.S (Valid Support - SNRZ)",
+          "role": "SUPPORT"
         },
         {
-          "price": 41.55,
-          "low": 41.47,
-          "high": 41.63,
-          "label": "پاڵپشتیی 1H (+1 بەهێزتر) ↻ SBR",
-          "role": "RESISTANCE"
+          "price": 40.76,
+          "low": 40.67,
+          "high": 40.85,
+          "label": "V.S (Valid Support - SNRZ)",
+          "role": "SUPPORT"
         }
       ],
       "confirmation": {
-        "verdict": "WAIT",
-        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
-        "inZone": false
+        "verdict": "WAIT_CONFIRM",
+        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 19,
-        "atr1h": 0.33,
+        "rsi15": 40,
+        "atr1h": 0.34,
         "c15m": {
           "nameKu": "کاندڵی بێلایان",
           "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
@@ -162,9 +181,9 @@
           "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
-          "bull": false,
+          "nameKu": "قوتدانی کڕیاران (Bull Engulf)",
+          "simpleKu": "کاندڵێکی سەوزی گەورە فرۆشیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ کڕین.",
+          "bull": true,
           "bear": false
         }
       }
@@ -209,7 +228,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 37,
-        "rsi4h": 27,
+        "rsi4h": 29,
         "atr1d": 1.25,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
@@ -240,34 +259,34 @@
     ]
   },
   "lockedZones": {
-    "dailyDate": "2026-12-29",
+    "dailyDate": "2026-12-30",
     "daily": [
       {
-        "price": 42.22,
-        "low": 42.14,
-        "high": 42.3,
-        "label": "بەرگریی 1H (+5 بەهێزتر)",
+        "price": 41.6,
+        "low": 41.51,
+        "high": 41.69,
+        "label": "پاڵپشتیی 1H (V.S)",
         "role": "RESISTANCE"
       },
       {
-        "price": 41.94,
-        "low": 41.86,
-        "high": 42.02,
-        "label": "بەرگریی 1H",
+        "price": 41.42,
+        "low": 41.33,
+        "high": 41.51,
+        "label": "S1 (پاڵپشتیی دوێنێ) (+5 بەهێزتر)",
         "role": "RESISTANCE"
       },
       {
-        "price": 41.7,
-        "low": 41.62,
-        "high": 41.78,
-        "label": "پاڵپشتیی 1H",
+        "price": 41.06,
+        "low": 40.97,
+        "high": 41.15,
+        "label": "V.S (Valid Support - SNRZ)",
         "role": "SUPPORT"
       },
       {
-        "price": 41.55,
-        "low": 41.47,
-        "high": 41.63,
-        "label": "پاڵپشتیی 1H (+1 بەهێزتر)",
+        "price": 40.76,
+        "low": 40.67,
+        "high": 40.85,
+        "label": "V.S (Valid Support - SNRZ)",
         "role": "SUPPORT"
       }
     ],
