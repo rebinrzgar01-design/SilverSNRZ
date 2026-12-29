@@ -11,9 +11,9 @@ const PROFIT_WEEKLY_45_OZ = 1.40; // +$45/kg (standard weekly TP1)
 const PROFIT_WEEKLY_75_OZ = 2.35; // +$75/kg (standard weekly TP2)
 
 // Anti-spam cooldowns & spacing
-const DAILY_COOLDOWN_MS = 2 * 60 * 60 * 1000;   // 2 hr
+const DAILY_COOLDOWN_MS = 45 * 60 * 1000;       // 45 min (active SNRZ)
 const WEEKLY_COOLDOWN_MS = 8 * 60 * 60 * 1000;  // 8 hr
-const MIN_GAP_DAILY = 0.35;
+const MIN_GAP_DAILY = 0.15;
 const MIN_GAP_WEEKLY = 0.85;
 
 // USD High-Impact News blackout (±35 min)
