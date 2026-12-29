@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 41.18,
-  "lastChecked": "2026-12-30 00:46 (سلێمانی)",
+  "lastSpot": 41.2,
+  "lastChecked": "2026-12-30 01:20 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -109,7 +109,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798580806929,
+    "fetchedAt": 1798582833139,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -130,8 +130,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 00:46",
-    "basis": -0.185,
+    "updatedAt": "2026-12-30 01:20",
+    "basis": -0.195,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -172,17 +172,17 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 39,
+        "rsi15": 51,
         "atr1h": 0.33,
         "c15m": {
-          "nameKu": "کاندڵی سەوزی بەهێز",
-          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "پشتڕاستکردنەوەی سەوز",
+          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
           "bull": true,
           "bear": false
         },
         "c1h": {
-          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
-          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "nameKu": "پشتڕاستکردنەوەی سەوز",
+          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
           "bull": true,
           "bear": false
         }
@@ -228,7 +228,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 37,
-        "rsi4h": 29,
+        "rsi4h": 30,
         "atr1d": 1.25,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
