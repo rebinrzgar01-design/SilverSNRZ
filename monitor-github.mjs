@@ -313,6 +313,45 @@ function isHighImpactNewsNow(events, nowMs = Date.now()) {
 
 // ---------- ZONE + CONFIRMATION VERDICT (NO BLIND SIGNALS!) ----------
 
+
+// ---------- SNRZ ENGINE HELPERS (Line-Chart V.S / V.R + 70% Breakout + SBR/RBS) ----------
+function findSnrzLevels(candles, lookback = 2, maxLevels = 6) {
+  if (!candles || candles.length < lookback * 2 + 4) return [];
+  const levels = [];
+  for (let i = lookback; i < candles.length - lookback - 2; i++) {
+    const c = candles[i].c;
+    const prevCloses = candles.slice(i - lookback, i).map(x => x.c);
+    const nextCloses = candles.slice(i + 1, i + 1 + lookback).map(x => x.c);
+    const moveAfter = Math.abs(candles[i + lookback].c - c);
+    const moveBefore = Math.abs(c - candles[i - lookback].c);
+    const atrApprox = candles.slice(Math.max(0, i - 5), i + 1).reduce((s, x) => s + (x.h - x.l), 0) / Math.min(6, i + 1) || 0.15;
+    const strongN = moveAfter >= atrApprox * 0.7 && moveBefore >= atrApprox * 0.3;
+
+    if (prevCloses.every(v => c <= v) && nextCloses.every(v => c <= v) && strongN) {
+      levels.push({ price: +c.toFixed(2), role: "SUPPORT", label: "V.S (Valid Support - SNRZ)" });
+    } else if (prevCloses.every(v => c >= v) && nextCloses.every(v => c >= v) && strongN) {
+      levels.push({ price: +c.toFixed(2), role: "RESISTANCE", label: "V.R (Valid Resistance - SNRZ)" });
+    }
+  }
+  return levels.slice(-maxLevels);
+}
+
+function isSnrzBreakout70(candle, zone, dir) {
+  if (!candle || !zone) return false;
+  const bodyLow = Math.min(candle.o, candle.c);
+  const bodyHigh = Math.max(candle.o, candle.c);
+  const body = Math.max(0.001, bodyHigh - bodyLow);
+  if (dir === "UP") {
+    const outside = Math.max(0, bodyHigh - Math.max(bodyLow, zone.high));
+    return (outside / body) >= 0.70 && candle.c > zone.high;
+  }
+  if (dir === "DOWN") {
+    const outside = Math.max(0, Math.min(bodyHigh, zone.low) - bodyLow);
+    return (outside / body) >= 0.70 && candle.c < zone.low;
+  }
+  return false;
+}
+
 function evaluateZoneConfirmation(spot, zones, patFast, patSlow, trendCode, opts = {}) {
   const proximity = opts.proximity || 0;
   const requireSlow = opts.requireSlow !== false; // Weekly stays strict (true); Daily uses softer 15m (false)
@@ -376,9 +415,12 @@ function calcStats(list) {
 }
 
 async function sendTelegramAlert(text, replyToMessageId = null) {
-  const token = process.env.TELEGRAM_BOT_TOKEN;
-  const chatId = process.env.TELEGRAM_CHAT_ID;
-  if (!token || !chatId) return null;
+  const token = (process.env.TELEGRAM_BOT_TOKEN || "").trim();
+  const chatId = (process.env.TELEGRAM_CHAT_ID || "").trim();
+  if (!token || !chatId) {
+    console.error("TELEGRAM SKIPPED: missing secret(s) -> hasToken:", !!token, "hasChatId:", !!chatId);
+    return null;
+  }
   try {
     const payload = { chat_id: chatId, text, parse_mode: "HTML" };
     if (replyToMessageId) {
@@ -389,8 +431,16 @@ async function sendTelegramAlert(text, replyToMessageId = null) {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload)
     });
     const d = await r.json().catch(() => null);
+    if (!r.ok || !d?.ok) {
+      console.error("TELEGRAM API ERROR:", r.status, d?.description || "unknown error");
+      return null;
+    }
+    console.log("TELEGRAM SENT OK, message_id:", d?.result?.message_id);
     return d?.result?.message_id ?? null;
-  } catch { return null; }
+  } catch (err) {
+    console.error("TELEGRAM FETCH ERROR:", err?.message || err);
+    return null;
+  }
 }
 
 async function sendTelegramDocument(filename, htmlContent, caption) {
@@ -487,8 +537,10 @@ export async function runMonitorCycle() {
 
   if (state.lockedZones.dailyDate !== today || !Array.isArray(state.lockedZones.daily) || state.lockedZones.daily.length === 0) {
     state.lockedZones.daily = pickTop4Zones([
+      ...findSnrzLevels(candles1h, 2, 8).map(x => toZone(x.price, dailyHalf, x.label, x.role)),
+      ...findSnrzLevels(candles15m, 3, 6).map(x => toZone(x.price, dailyHalf, x.label, x.role)),
       ...computeDailyPivots(candles1d).map(x => toZone(x.price, dailyHalf, x.label, x.price >= spot ? "RESISTANCE" : "SUPPORT")),
-      ...findSwingLevels(candles1h, 2, 6).map(x => toZone(x.price, dailyHalf, x.role === "SUPPORT" ? "پاڵپشتیی 1H" : "بەرگریی 1H", x.role))
+      ...findSwingLevels(candles1h, 2, 4).map(x => toZone(x.price, dailyHalf, x.role === "SUPPORT" ? "پاڵپشتیی 1H (V.S)" : "بەرگریی 1H (V.R)", x.role))
     ], dailyHalf, spot);
     state.lockedZones.dailyDate = today;
   }
@@ -513,11 +565,18 @@ export async function runMonitorCycle() {
   }
 
   // Flip ONLY the role (SUPPORT <-> RESISTANCE) if a closed candle clearly breaks the locked zone; boundaries stay fixed!
+  const last1hCandle = candles1h && candles1h.length >= 2 ? candles1h[candles1h.length - 2] : null;
   const dailyZones = (state.lockedZones.daily || []).map(z => {
     let role = z.role;
-    if (z.role === "SUPPORT" && last1hClose < z.low - 0.05) role = "RESISTANCE";
-    else if (z.role === "RESISTANCE" && last1hClose > z.high + 0.05) role = "SUPPORT";
-    return { ...z, role };
+    let label = z.label;
+    if (z.role === "SUPPORT" && (isSnrzBreakout70(last1hCandle, z, "DOWN") || last1hClose < z.low - 0.05)) {
+      role = "RESISTANCE";
+      if (!label.includes("SBR")) label += " ↻ SBR";
+    } else if (z.role === "RESISTANCE" && (isSnrzBreakout70(last1hCandle, z, "UP") || last1hClose > z.high + 0.05)) {
+      role = "SUPPORT";
+      if (!label.includes("RBS")) label += " ↻ RBS";
+    }
+    return { ...z, role, label };
   });
   const weeklyZones = (state.lockedZones.weekly || []).map(z => {
     let role = z.role;
@@ -605,13 +664,13 @@ export async function runMonitorCycle() {
         sig.status = "HIT"; sig.hitTime = timeStr; sig.hitPrice = spot;
         pendingAlerts.push({
           replyTo: sig.telegramMessageId || null,
-          text: `✅ <b>تارگێت پێکرا! (${labelMap[listName]})</b>\n• <b>${sig.side === "BUY" ? "کڕین BUY" : "فرۆشتن SELL"}</b>\n• داغڵبوون: <b>$${sig.entry.toFixed(2)}</b> → تارگێت: <b>$${sig.target.toFixed(2)}</b> (${sig.profitLabel})\n• نرخی پێکان: <b>$${spot.toFixed(2)}</b> (${timeStr})`
+          text: `✅ <b>تارگێت پێکرا! (${labelMap[listName]})</b>\n• بڕیار: <b>${sig.side === "BUY" ? "کڕین BUY" : "فرۆشتن SELL"}</b>\n• کاتی سیگناڵ: <b>${sig.time || "-"}</b> → کاتی کۆتایی: <b>${timeStr}</b>\n• داغڵبوون: <b>$${sig.entry.toFixed(2)}</b> → تارگێت: <b>$${sig.target.toFixed(2)}</b> (${sig.profitLabel})\n• نرخی پێکان: <b>$${spot.toFixed(2)}</b>`
         });
       } else if (cancelBuy || cancelSell) {
         sig.status = "CANCELLED"; sig.cancelTime = timeStr; sig.cancelPrice = +checkClose.toFixed(2);
         pendingAlerts.push({
           replyTo: sig.telegramMessageId || null,
-          text: `⚠️ <b>سیگناڵ هەڵوەشایەوە (${labelMap[listName]})</b>\n• هۆکار: داخستنی کاندڵی ${tfLbl} لە پشت سنووری هەڵوەشانەوە (<b>$${checkClose.toFixed(2)}</b>)\n• خاڵی هەڵوەشانەوە: <b>$${sig.stopPrice.toFixed(2)}</b>`
+          text: `⚠️ <b>سیگناڵ هەڵوەشایەوە (${labelMap[listName]})</b>\n• بڕیار: <b>${sig.side === "BUY" ? "کڕین BUY" : "فرۆشتن SELL"}</b>\n• کاتی سیگناڵ: <b>${sig.time || "-"}</b> → کاتی هەڵوەشانەوە: <b>${timeStr}</b>\n• هۆکار: داخستنی کاندڵی ${tfLbl} لە پشت سنووری هەڵوەشانەوە (<b>$${checkClose.toFixed(2)}</b>)\n• خاڵی هەڵوەشانەوە: <b>$${sig.stopPrice.toFixed(2)}</b>`
         });
       }
     }
@@ -629,7 +688,7 @@ export async function runMonitorCycle() {
     state.dailySignals.unshift(sig);
     pendingAlerts.push({
       sigRef: sig,
-      text: `🔔 <b>سیگناڵی ڕۆژانە — Zone + Confirmation (${dailyConf.pct}%)</b>\n• بڕیار: <b>${sig.side === "BUY" ? "کڕین BUY" : "فرۆشتن SELL"}</b>\n• داغڵبوون: <b>$${spot.toFixed(2)}</b> ($${Math.round(spot * KG_FACTOR).toLocaleString()}/kg)\n• تارگێت: <b>$${target.toFixed(2)}</b> (${tpLbl})\n• هەڵوەشانەوە (داخستنی 1H): <b>$${stopPrice.toFixed(2)}</b>\n• زۆن: <b>${dailyConf.activeZone.label}</b>\n• ${dailyConf.verdictKu}`
+      text: `🔔 <b>سیگناڵی ڕۆژانە — SNRZ (${dailyConf.pct}%)</b>\n• کاتی سیگناڵ: <b>${timeStr}</b> (${today})\n• بڕیار: <b>${sig.side === "BUY" ? "کڕین BUY" : "فرۆشتن SELL"}</b>\n• داغڵبوون: <b>$${spot.toFixed(2)}</b> ($${Math.round(spot * KG_FACTOR).toLocaleString()}/kg)\n• تارگێت: <b>$${target.toFixed(2)}</b> (${tpLbl})\n• هەڵوەشانەوە (داخستنی 1H): <b>$${stopPrice.toFixed(2)}</b>\n• زۆن: <b>${dailyConf.activeZone.label}</b>\n• ${dailyConf.verdictKu}`
     });
   }
 
@@ -645,12 +704,12 @@ export async function runMonitorCycle() {
     state.weeklySignals.unshift(sig);
     pendingAlerts.push({
       sigRef: sig,
-      text: `🚨 <b>سیگناڵی هەفتانە — Zone + Confirmation (${weeklyConf.pct}%)</b>\n• بڕیار: <b>${sig.side === "BUY" ? "کڕینی هەفتە BUY" : "فرۆشتنی هەفتە SELL"}</b>\n• داغڵبوون: <b>$${spot.toFixed(2)}</b> ($${Math.round(spot * KG_FACTOR).toLocaleString()}/kg)\n• تارگێت: <b>$${target.toFixed(2)}</b> (${tpLbl})\n• هەڵوەشانەوە (داخستنی 4H): <b>$${stopPrice.toFixed(2)}</b>\n• زۆن: <b>${weeklyConf.activeZone.label}</b>\n• ${weeklyConf.verdictKu}`
+      text: `🚨 <b>سیگناڵی هەفتانە — SNRZ (${weeklyConf.pct}%)</b>\n• کاتی سیگناڵ: <b>${timeStr}</b> (${today})\n• بڕیار: <b>${sig.side === "BUY" ? "کڕینی هەفتە BUY" : "فرۆشتنی هەفتە SELL"}</b>\n• داغڵبوون: <b>$${spot.toFixed(2)}</b> ($${Math.round(spot * KG_FACTOR).toLocaleString()}/kg)\n• تارگێت: <b>$${target.toFixed(2)}</b> (${tpLbl})\n• هەڵوەشانەوە (داخستنی 4H): <b>$${stopPrice.toFixed(2)}</b>\n• زۆن: <b>${weeklyConf.activeZone.label}</b>\n• ${weeklyConf.verdictKu}`
     });
   }
 
   // 4. Nightly 11:30 PM & Friday 11:45 PM Reports
-  if (hourBaghdad === 23 && minBaghdad >= 30 && state.lastReportDate !== today) {
+  if (((hourBaghdad === 23 && minBaghdad >= 15) || (hourBaghdad === 0 && minBaghdad <= 45)) && state.lastReportDate !== today) {
     const rows = [...state.dailySignals.map(s => ({ ...s, date: today, group: "ڕۆژانە" })), ...state.weeklySignals.map(s => ({ ...s, date: today, group: "هەفتانە" }))];
     const st = calcStats(rows);
     await sendTelegramAlert(`📊 <b>ڕاپۆرتی کۆتایی ڕۆژ (${today})</b>\nسیگناڵ: <b>${st.total}</b> | ✓ پێکرا: <b>${st.hits}</b> | ✗ هەڵوەشاوە: <b>${st.cancelled}</b> | ⏳ کراوە: <b>${st.pending}</b> | Win Rate: <b>${st.winRate}%</b>`);
@@ -658,7 +717,7 @@ export async function runMonitorCycle() {
     state.lastReportDate = today;
   }
 
-  if (dayOfWeek === 5 && hourBaghdad === 23 && minBaghdad >= 45 && state.lastWeeklyReportDate !== today) {
+  if (dayOfWeek === 5 && hourBaghdad === 23 && minBaghdad >= 30 && state.lastWeeklyReportDate !== today) {
     const days = [{ date: today, dailySignals: state.dailySignals, weeklySignals: state.weeklySignals }, ...(state.prevArchive || []).slice(0, 6)];
     const rows = days.flatMap(d => [...(d.dailySignals || []).map(s => ({ ...s, date: d.date, group: "ڕۆژانە" })), ...(d.weeklySignals || []).map(s => ({ ...s, date: d.date, group: "هەفتانە" }))]);
     const st = calcStats(rows);
