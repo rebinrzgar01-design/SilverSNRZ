@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 41.25,
-  "lastChecked": "2026-12-29 21:27 (سلێمانی)",
+  "lastSpot": 41.04,
+  "lastChecked": "2026-12-29 22:28 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -90,7 +90,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798568840716,
+    "fetchedAt": 1798572527119,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -111,8 +111,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 21:27",
-    "basis": -0.21,
+    "updatedAt": "2026-12-29 22:28",
+    "basis": -0.23,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -153,19 +153,19 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 7,
-        "atr1h": 0.35,
+        "rsi15": 14,
+        "atr1h": 0.33,
         "c15m": {
-          "nameKu": "کاندڵی سەوزی بەهێز",
-          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
-          "bull": false,
-          "bear": false
-        },
-        "c1h": {
           "nameKu": "کاندڵی بێلایان",
           "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
           "bear": false
+        },
+        "c1h": {
+          "nameKu": "پشتڕاستکردنەوەی سوور",
+          "simpleKu": "کاندڵی سوور نزمتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ خوارەوە.",
+          "bull": false,
+          "bear": true
         }
       }
     },
@@ -201,15 +201,15 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT",
-        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
-        "inZone": false
+        "verdict": "BREAKDOWN_SELL",
+        "verdictKu": "هێزی شکان بەرەو خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
+        "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 37,
-        "rsi4h": 35,
+        "rsi4h": 33,
         "atr1d": 1.25,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
