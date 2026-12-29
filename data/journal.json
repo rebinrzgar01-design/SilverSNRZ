@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "lastSpot": 41.18,
-  "lastChecked": "2026-12-30 00:05 (سلێمانی)",
+  "lastChecked": "2026-12-30 00:46 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -109,7 +109,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798578313354,
+    "fetchedAt": 1798580806929,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -130,8 +130,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 00:05",
-    "basis": -0.17,
+    "updatedAt": "2026-12-30 00:46",
+    "basis": -0.185,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -172,17 +172,17 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 40,
-        "atr1h": 0.34,
+        "rsi15": 39,
+        "atr1h": 0.33,
         "c15m": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
-          "bull": false,
+          "nameKu": "کاندڵی سەوزی بەهێز",
+          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
+          "bull": true,
           "bear": false
         },
         "c1h": {
-          "nameKu": "قوتدانی کڕیاران (Bull Engulf)",
-          "simpleKu": "کاندڵێکی سەوزی گەورە فرۆشیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ کڕین.",
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
           "bull": true,
           "bear": false
         }
