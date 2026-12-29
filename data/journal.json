@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 42.4,
-  "lastChecked": "2026-12-29 15:16 (سلێمانی)",
+  "lastSpot": 42.3,
+  "lastChecked": "2026-12-29 16:27 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -74,7 +74,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798546598474,
+    "fetchedAt": 1798550821020,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -95,8 +95,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 15:16",
-    "basis": -0.265,
+    "updatedAt": "2026-12-29 16:27",
+    "basis": -0.105,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -104,8 +104,8 @@
           "price": 42.22,
           "low": 42.14,
           "high": 42.3,
-          "label": "بەرگریی 1H (+5 بەهێزتر) ↻ RBS",
-          "role": "SUPPORT"
+          "label": "بەرگریی 1H (+5 بەهێزتر)",
+          "role": "RESISTANCE"
         },
         {
           "price": 41.94,
@@ -130,15 +130,15 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT",
-        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
-        "inZone": false
+        "verdict": "WAIT_CONFIRM",
+        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو سەرەوە ↗",
         "trendCode": "BULLISH",
-        "rsi15": 36,
-        "atr1h": 0.32,
+        "rsi15": 33,
+        "atr1h": 0.33,
         "c15m": {
           "nameKu": "کاندڵی بێلایان",
           "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
@@ -146,9 +146,9 @@
           "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
-          "bull": false,
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "bull": true,
           "bear": false
         }
       }
@@ -192,8 +192,8 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 42,
-        "rsi4h": 56,
+        "rsi1d": 41,
+        "rsi4h": 50,
         "atr1d": 1.25,
         "c4h": {
           "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
