@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 42.22,
-  "lastChecked": "2026-12-29 17:21 (سلێمانی)",
+  "lastSpot": 41.98,
+  "lastChecked": "2026-12-29 18:14 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -74,7 +74,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798554087915,
+    "fetchedAt": 1798557288252,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -95,8 +95,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 17:21",
-    "basis": -0.16,
+    "updatedAt": "2026-12-29 18:14",
+    "basis": -0.23,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -111,8 +111,8 @@
           "price": 41.94,
           "low": 41.86,
           "high": 42.02,
-          "label": "بەرگریی 1H ↻ RBS",
-          "role": "SUPPORT"
+          "label": "بەرگریی 1H",
+          "role": "RESISTANCE"
         },
         {
           "price": 41.7,
@@ -135,9 +135,9 @@
         "inZone": true
       },
       "candles": {
-        "trendKu": "بەرەو سەرەوە ↗",
-        "trendCode": "BULLISH",
-        "rsi15": 43,
+        "trendKu": "بەرەو خوارەوە ↘",
+        "trendCode": "BEARISH",
+        "rsi15": 34,
         "atr1h": 0.34,
         "c15m": {
           "nameKu": "کاندڵی بێلایان",
@@ -193,7 +193,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 41,
-        "rsi4h": 49,
+        "rsi4h": 46,
         "atr1d": 1.25,
         "c4h": {
           "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
