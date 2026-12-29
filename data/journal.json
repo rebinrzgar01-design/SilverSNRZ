@@ -1,10 +1,24 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 42.26,
-  "lastChecked": "2026-12-29 04:03 (سلێمانی)",
+  "lastSpot": 42.33,
+  "lastChecked": "2026-12-29 06:06 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
-  "dailySignals": [],
+  "dailySignals": [
+    {
+      "id": 1798513603076,
+      "time": "06:06",
+      "side": "BUY",
+      "pct": 76,
+      "entry": 42.33,
+      "target": 42.7,
+      "stopPrice": 41.86,
+      "profitLabel": "+$12/kg",
+      "status": "PENDING",
+      "hitTime": null,
+      "telegramMessageId": 5
+    }
+  ],
   "weeklySignals": [],
   "prevArchive": [
     {
@@ -60,7 +74,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798506226026,
+    "fetchedAt": 1798513602716,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -81,8 +95,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 04:03",
-    "basis": -0.085,
+    "updatedAt": "2026-12-29 06:06",
+    "basis": -0.17,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -116,24 +130,24 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "verdict": "BREAKOUT_BUY",
+        "verdictKu": "هێزی شکان بەرەو سەرەوە زیاترە (کۆنفێرمەیشنی کڕین ✓)",
         "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو سەرەوە ↗",
         "trendCode": "BULLISH",
-        "rsi15": 77,
-        "atr1h": 0.22,
+        "rsi15": 58,
+        "atr1h": 0.26,
         "c15m": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
-          "bull": false,
+          "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
+          "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
+          "bull": true,
           "bear": false
         },
         "c1h": {
-          "nameKu": "پشتڕاستکردنەوەی سەوز",
-          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
           "bull": true,
           "bear": false
         }
@@ -178,9 +192,9 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 41,
-        "rsi4h": 69,
-        "atr1d": 1.29,
+        "rsi1d": 42,
+        "rsi4h": 71,
+        "atr1d": 1.25,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
           "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
@@ -188,25 +202,14 @@
           "bear": false
         },
         "c1d": {
-          "nameKu": "پشتڕاستکردنەوەی سەوز",
-          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
-          "bull": true,
-          "bear": false
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "bull": false,
+          "bear": true
         }
       }
     },
     "news": [
-      {
-        "title": "President Trump Speaks",
-        "impact": "Medium",
-        "forecast": "-",
-        "previous": "-",
-        "actual": "-",
-        "silverImpact": "WAIT",
-        "dateStr": "12-28",
-        "timeStr": "17:30",
-        "ts": 1798468200000
-      },
       {
         "title": "FOMC Meeting Minutes",
         "impact": "High",
