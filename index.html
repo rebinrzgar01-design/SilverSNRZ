@@ -294,16 +294,17 @@
       } else {
         hEl.innerHTML = rows.map(sig => {
           const isHit = sig.status === 'HIT', isCan = sig.status === 'CANCELLED', isBuy = sig.side === 'BUY';
+          const endTime = isHit ? (sig.hitTime || '') : (isCan ? (sig.cancelTime || '') : '');
           const badge = isHit
-            ? `<span class="px-2 py-0.5 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-500/60 font-bold">✓ پێکرا ($${Number(sig.hitPrice || sig.target).toFixed(2)})</span>`
+            ? `<span class="px-2 py-0.5 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-500/60 font-bold">✓ پێکرا ($${Number(sig.hitPrice || sig.target).toFixed(2)})${endTime ? ` • ${endTime}` : ''}</span>`
             : isCan
-              ? `<span class="px-2 py-0.5 rounded-full bg-rose-950 text-rose-300 border border-rose-500/60 font-bold">✗ هەڵوەشاوە ($${Number(sig.cancelPrice || sig.stopPrice || 0).toFixed(2)})</span>`
+              ? `<span class="px-2 py-0.5 rounded-full bg-rose-950 text-rose-300 border border-rose-500/60 font-bold">✗ هەڵوەشاوە ($${Number(sig.cancelPrice || sig.stopPrice || 0).toFixed(2)})${endTime ? ` • ${endTime}` : ''}</span>`
               : `<span class="px-2 py-0.5 rounded-full bg-amber-950 text-amber-300 border border-amber-500/60 font-bold">⏳ کراوە</span>`;
           return `
             <div class="bg-slate-950/85 border ${isHit ? 'border-emerald-500/50' : (isCan ? 'border-rose-500/50' : 'border-slate-700')} rounded-xl p-3 flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap items-center gap-1.5">
                 <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-200 font-bold">${sig._g}</span>
-                <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-300">${sig.time}</span>
+                <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-300">🕒 ${sig.time || '-'}${endTime ? ` → ${endTime}` : ''}</span>
                 <span class="px-2 py-0.5 rounded font-extrabold ${isBuy ? 'bg-emerald-950 text-emerald-300' : 'bg-rose-950 text-rose-300'}">${isBuy ? 'کڕین BUY' : 'فرۆشتن SELL'} (${sig.pct}%)</span>
                 <span dir="ltr" class="text-white font-bold">$${Number(sig.entry).toFixed(2)} → $${Number(sig.target).toFixed(2)} (${sig.profitLabel})</span>
                 <span dir="ltr" class="text-rose-300 text-[11px]">Stop: $${Number(sig.stopPrice || 0).toFixed(2)}</span>
