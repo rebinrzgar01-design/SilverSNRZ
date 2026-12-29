@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 41.27,
-  "lastChecked": "2026-12-29 20:43 (سلێمانی)",
+  "lastSpot": 41.25,
+  "lastChecked": "2026-12-29 21:27 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -90,7 +90,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798566235337,
+    "fetchedAt": 1798568840716,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -111,8 +111,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 20:43",
-    "basis": -0.235,
+    "updatedAt": "2026-12-29 21:27",
+    "basis": -0.21,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -153,19 +153,19 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 5,
+        "rsi15": 7,
         "atr1h": 0.35,
         "c15m": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
+          "nameKu": "کاندڵی سەوزی بەهێز",
+          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": false
         },
         "c1h": {
-          "nameKu": "پشتڕاستکردنەوەی سوور",
-          "simpleKu": "کاندڵی سوور نزمتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ خوارەوە.",
+          "nameKu": "کاندڵی بێلایان",
+          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
           "bull": false,
-          "bear": true
+          "bear": false
         }
       }
     },
@@ -208,7 +208,7 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 38,
+        "rsi1d": 37,
         "rsi4h": 35,
         "atr1d": 1.25,
         "c4h": {
