@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 42.07,
-  "lastChecked": "2026-12-29 02:52 (سلێمانی)",
+  "lastSpot": 42.26,
+  "lastChecked": "2026-12-29 04:03 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -60,7 +60,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798501927109,
+    "fetchedAt": 1798506226026,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -81,8 +81,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 02:52",
-    "basis": -0.23,
+    "updatedAt": "2026-12-29 04:03",
+    "basis": -0.085,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -98,7 +98,7 @@
           "low": 41.86,
           "high": 42.02,
           "label": "بەرگریی 1H",
-          "role": "RESISTANCE"
+          "role": "SUPPORT"
         },
         {
           "price": 41.7,
@@ -123,17 +123,17 @@
       "candles": {
         "trendKu": "بەرەو سەرەوە ↗",
         "trendCode": "BULLISH",
-        "rsi15": 83,
+        "rsi15": 77,
         "atr1h": 0.22,
         "c15m": {
-          "nameKu": "پشتڕاستکردنەوەی سەوز",
-          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
-          "bull": true,
+          "nameKu": "کاندڵی بێلایان",
+          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
+          "bull": false,
           "bear": false
         },
         "c1h": {
-          "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
-          "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
+          "nameKu": "پشتڕاستکردنەوەی سەوز",
+          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
           "bull": true,
           "bear": false
         }
@@ -179,11 +179,11 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 41,
-        "rsi4h": 61,
+        "rsi4h": 69,
         "atr1d": 1.29,
         "c4h": {
-          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
-          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
+          "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
           "bull": true,
           "bear": false
         },
