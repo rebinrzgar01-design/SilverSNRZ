@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "lastSpot": 42.4,
-  "lastChecked": "2026-12-29 09:32 (سلێمانی)",
+  "lastSpot": 42.65,
+  "lastChecked": "2026-12-29 10:12 (سلێمانی)",
   "lastReportDate": "2026-12-27",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -74,7 +74,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798525925217,
+    "fetchedAt": 1798528344133,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -95,8 +95,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-29 09:32",
-    "basis": -0.31,
+    "updatedAt": "2026-12-29 10:12",
+    "basis": -0.1,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -104,14 +104,14 @@
           "price": 42.22,
           "low": 42.14,
           "high": 42.3,
-          "label": "بەرگریی 1H (+5 بەهێزتر)",
+          "label": "بەرگریی 1H (+5 بەهێزتر) ↻ RBS",
           "role": "SUPPORT"
         },
         {
           "price": 41.94,
           "low": 41.86,
           "high": 42.02,
-          "label": "بەرگریی 1H",
+          "label": "بەرگریی 1H ↻ RBS",
           "role": "SUPPORT"
         },
         {
@@ -137,18 +137,18 @@
       "candles": {
         "trendKu": "بەرەو سەرەوە ↗",
         "trendCode": "BULLISH",
-        "rsi15": 66,
+        "rsi15": 61,
         "atr1h": 0.24,
         "c15m": {
-          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
-          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
-          "bull": false,
-          "bear": true
+          "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
+          "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
+          "bull": true,
+          "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
-          "bull": false,
+          "nameKu": "کاندڵی سەوزی بەهێز",
+          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
+          "bull": true,
           "bear": false
         }
       }
