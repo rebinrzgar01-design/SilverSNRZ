@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 41.19,
-  "lastChecked": "2026-12-30 17:29 (سلێمانی)",
+  "lastSpot": 41.09,
+  "lastChecked": "2026-12-30 18:22 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -153,7 +153,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798640958928,
+    "fetchedAt": 1798644132946,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -174,8 +174,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 17:29",
-    "basis": -0.26,
+    "updatedAt": "2026-12-30 18:22",
+    "basis": -0.245,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -216,17 +216,17 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 67,
-        "atr1h": 0.31,
+        "rsi15": 63,
+        "atr1h": 0.29,
         "c15m": {
-          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
-          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
+          "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
+          "simpleKu": "کاندڵێکی سووری گەورە کڕیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ فرۆشتن.",
           "bull": false,
           "bear": true
         },
         "c1h": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": false
         }
@@ -260,12 +260,12 @@
           "low": 40.7,
           "high": 41.22,
           "label": "PWL (بنکەی هەفتەی پێشوو)",
-          "role": "SUPPORT"
+          "role": "RESISTANCE"
         }
       ],
       "confirmation": {
-        "verdict": "BREAKDOWN_SELL",
-        "verdictKu": "هێزی شکان بەرەو خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
+        "verdict": "REJECTION_SELL",
+        "verdictKu": "هێزی گەڕانەوە بۆ خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
         "inZone": true
       },
       "candles": {
