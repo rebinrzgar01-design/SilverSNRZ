@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 40.88,
-  "lastChecked": "2026-12-30 14:43 (سلێمانی)",
+  "lastSpot": 40.9,
+  "lastChecked": "2026-12-30 15:26 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -153,7 +153,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798630992233,
+    "fetchedAt": 1798633606370,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -174,8 +174,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 14:43",
-    "basis": -0.155,
+    "updatedAt": "2026-12-30 15:26",
+    "basis": -0.145,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -210,25 +210,25 @@
       ],
       "confirmation": {
         "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
         "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 24,
-        "atr1h": 0.26,
+        "rsi15": 26,
+        "atr1h": 0.27,
         "c15m": {
-          "nameKu": "کاندڵی سەوزی بەهێز",
-          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
-          "bull": false,
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "bull": true,
           "bear": false
         },
         "c1h": {
-          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
-          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
-          "bull": false,
-          "bear": true
+          "nameKu": "پشتڕاستکردنەوەی سەوز",
+          "simpleKu": "کاندڵی سەوز بەرزتر لە پێشوو داخراوە — نیشانەی ئەرێنی بۆ سەرەوە.",
+          "bull": true,
+          "bear": false
         }
       }
     },
@@ -253,7 +253,7 @@
           "low": 41.32,
           "high": 41.84,
           "label": "پاڵپشتیی 1D",
-          "role": "SUPPORT"
+          "role": "RESISTANCE"
         },
         {
           "price": 40.96,
@@ -264,21 +264,21 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "verdict": "BREAKDOWN_SELL",
+        "verdictKu": "هێزی شکان بەرەو خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
         "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 34,
-        "rsi4h": 37,
+        "rsi4h": 39,
         "atr1d": 1.26,
         "c4h": {
-          "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
-          "simpleKu": "کڕیاران دوو لووتکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو سەرەوە زاڵە.",
-          "bull": true,
-          "bear": false
+          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
+          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
+          "bull": false,
+          "bear": true
         },
         "c1d": {
           "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
