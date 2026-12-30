@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "lastSpot": 40.37,
-  "lastChecked": "2026-12-30 20:06 (سلێمانی)",
+  "lastChecked": "2026-12-30 20:50 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -153,7 +153,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798650369828,
+    "fetchedAt": 1798653014720,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -174,7 +174,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 20:06",
+    "updatedAt": "2026-12-30 20:50",
     "basis": 0,
     "newsBlocked": false,
     "daily": {
@@ -217,7 +217,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi15": 50,
-        "atr1h": 0.31,
+        "atr1h": 0.33,
         "c15m": {
           "nameKu": "داتا بەس نییە",
           "simpleKu": "هێشتا داتای تەواو نییە.",
@@ -225,10 +225,10 @@
           "bear": false
         },
         "c1h": {
-          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
-          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
-          "bull": false,
-          "bear": true
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "bull": true,
+          "bear": false
         }
       }
     },
@@ -260,7 +260,7 @@
           "low": 40.7,
           "high": 41.22,
           "label": "PWL (بنکەی هەفتەی پێشوو)",
-          "role": "RESISTANCE"
+          "role": "SUPPORT"
         }
       ],
       "confirmation": {
@@ -272,7 +272,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 33,
-        "rsi4h": 34,
+        "rsi4h": 31,
         "atr1d": 1.26,
         "c4h": {
           "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
