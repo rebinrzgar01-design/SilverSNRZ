@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 41.25,
-  "lastChecked": "2026-12-30 11:29 (سلێمانی)",
+  "lastSpot": 41.12,
+  "lastChecked": "2026-12-30 12:21 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -149,7 +149,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798619374355,
+    "fetchedAt": 1798622484783,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -170,8 +170,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 11:29",
-    "basis": -0.165,
+    "updatedAt": "2026-12-30 12:21",
+    "basis": -0.3,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -205,24 +205,24 @@
         }
       ],
       "confirmation": {
-        "verdict": "REJECTION_SELL",
-        "verdictKu": "هێزی گەڕانەوە بۆ خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
+        "verdict": "WAIT_CONFIRM",
+        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
         "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 40,
-        "atr1h": 0.25,
+        "rsi15": 31,
+        "atr1h": 0.24,
         "c15m": {
-          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
-          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
+          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
+          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
           "bull": false,
           "bear": true
         },
         "c1h": {
-          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
-          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
+          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
+          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
           "bull": false,
           "bear": true
         }
@@ -260,9 +260,9 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT",
-        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
-        "inZone": false
+        "verdict": "WAIT_CONFIRM",
+        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
