@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 41.09,
-  "lastChecked": "2026-12-30 18:22 (سلێمانی)",
+  "lastSpot": 40.6,
+  "lastChecked": "2026-12-30 19:16 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -153,7 +153,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798644132946,
+    "fetchedAt": 1798647367306,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -174,8 +174,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 18:22",
-    "basis": -0.245,
+    "updatedAt": "2026-12-30 19:16",
+    "basis": 0,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -197,38 +197,38 @@
           "price": 41.06,
           "low": 40.97,
           "high": 41.15,
-          "label": "V.S (Valid Support - SNRZ)",
-          "role": "SUPPORT"
+          "label": "V.S (Valid Support - SNRZ) ↻ SBR",
+          "role": "RESISTANCE"
         },
         {
           "price": 40.76,
           "low": 40.67,
           "high": 40.85,
-          "label": "V.S (Valid Support - SNRZ)",
-          "role": "SUPPORT"
+          "label": "V.S (Valid Support - SNRZ) ↻ SBR",
+          "role": "RESISTANCE"
         }
       ],
       "confirmation": {
         "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
         "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 63,
-        "atr1h": 0.29,
+        "rsi15": 50,
+        "atr1h": 0.31,
         "c15m": {
-          "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
-          "simpleKu": "کاندڵێکی سووری گەورە کڕیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ فرۆشتن.",
-          "bull": false,
-          "bear": true
-        },
-        "c1h": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "داتا بەس نییە",
+          "simpleKu": "هێشتا داتای تەواو نییە.",
           "bull": false,
           "bear": false
+        },
+        "c1h": {
+          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
+          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
+          "bull": false,
+          "bear": true
         }
       }
     },
@@ -260,23 +260,23 @@
           "low": 40.7,
           "high": 41.22,
           "label": "PWL (بنکەی هەفتەی پێشوو)",
-          "role": "RESISTANCE"
+          "role": "SUPPORT"
         }
       ],
       "confirmation": {
-        "verdict": "REJECTION_SELL",
-        "verdictKu": "هێزی گەڕانەوە بۆ خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 35,
-        "rsi4h": 45,
+        "rsi1d": 33,
+        "rsi4h": 34,
         "atr1d": 1.26,
         "c4h": {
-          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
-          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
+          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
+          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
           "bull": false,
           "bear": true
         },
