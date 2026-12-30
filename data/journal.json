@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 41.12,
-  "lastChecked": "2026-12-30 12:21 (سلێمانی)",
+  "lastSpot": 41.08,
+  "lastChecked": "2026-12-30 13:12 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -27,9 +27,10 @@
       "target": 41.08,
       "stopPrice": 41.9,
       "profitLabel": "+$12/kg",
-      "status": "PENDING",
-      "hitTime": null,
-      "telegramMessageId": 14
+      "status": "HIT",
+      "hitTime": "13:12",
+      "telegramMessageId": 14,
+      "hitPrice": 41.08
     },
     {
       "id": 1798607923221,
@@ -149,7 +150,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798622484783,
+    "fetchedAt": 1798625548212,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -170,8 +171,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 12:21",
-    "basis": -0.3,
+    "updatedAt": "2026-12-30 13:12",
+    "basis": -0.17,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -212,17 +213,17 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 31,
-        "atr1h": 0.24,
+        "rsi15": 22,
+        "atr1h": 0.25,
         "c15m": {
-          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
-          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": true
         },
         "c1h": {
-          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
-          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
+          "nameKu": "کاندڵی سووری بەهێز",
+          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
           "bull": false,
           "bear": true
         }
@@ -268,7 +269,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 35,
-        "rsi4h": 42,
+        "rsi4h": 40,
         "atr1d": 1.26,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
