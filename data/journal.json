@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "lastSpot": 41.1,
-  "lastChecked": "2026-12-30 02:35 (سلێمانی)",
+  "lastChecked": "2026-12-30 03:12 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -109,7 +109,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798587325057,
+    "fetchedAt": 1798589561326,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -130,8 +130,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 02:35",
-    "basis": -0.245,
+    "updatedAt": "2026-12-30 03:12",
+    "basis": -0.205,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -172,8 +172,8 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 55,
-        "atr1h": 0.31,
+        "rsi15": 54,
+        "atr1h": 0.29,
         "c15m": {
           "nameKu": "کاندڵی سەوزی بەهێز",
           "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
@@ -181,10 +181,10 @@
           "bear": false
         },
         "c1h": {
-          "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
-          "simpleKu": "کاندڵێکی سووری گەورە کڕیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ فرۆشتن.",
-          "bull": false,
-          "bear": true
+          "nameKu": "کاندڵی سەوزی بەهێز",
+          "simpleKu": "پاڵنانی بەهێزی کڕیاران لەم کاندڵەدا دیارە.",
+          "bull": true,
+          "bear": false
         }
       }
     },
@@ -220,19 +220,19 @@
         }
       ],
       "confirmation": {
-        "verdict": "BREAKDOWN_SELL",
-        "verdictKu": "هێزی شکان بەرەو خوارەوە زیاترە (کۆنفێرمەیشنی فرۆشتن ✓)",
+        "verdict": "WAIT_CONFIRM",
+        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
         "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 37,
-        "rsi4h": 29,
+        "rsi4h": 28,
         "atr1d": 1.25,
         "c4h": {
-          "nameKu": "شکاندنی بەهێزی خوارەوە (Breakdown)",
-          "simpleKu": "فرۆشیاران دوو بنکەی پێشوویان بە هێز شکاندووە — هێزی شکان بەرەو خوارەوە زاڵە.",
+          "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
+          "simpleKu": "نرخ لە سەرەوە ڕەتکرایەوە و گەڕایەوە خوارەوە — هێزی گەڕانەوە بەرەو خوارەوە.",
           "bull": false,
           "bear": true
         },
