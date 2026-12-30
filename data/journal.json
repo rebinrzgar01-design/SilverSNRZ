@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 41.17,
-  "lastChecked": "2026-12-30 05:20 (سلێمانی)",
+  "lastSpot": 41.21,
+  "lastChecked": "2026-12-30 06:15 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -109,7 +109,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798597225496,
+    "fetchedAt": 1798600537045,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -130,8 +130,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 05:20",
-    "basis": -0.105,
+    "updatedAt": "2026-12-30 06:15",
+    "basis": -0.24,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -172,18 +172,18 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 44,
-        "atr1h": 0.29,
+        "rsi15": 57,
+        "atr1h": 0.28,
         "c15m": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
-          "bull": false,
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "bull": true,
           "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
-          "bull": false,
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "bull": true,
           "bear": false
         }
       }
@@ -209,7 +209,7 @@
           "low": 41.32,
           "high": 41.84,
           "label": "پاڵپشتیی 1D",
-          "role": "SUPPORT"
+          "role": "RESISTANCE"
         },
         {
           "price": 40.96,
@@ -228,7 +228,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 35,
-        "rsi4h": 27,
+        "rsi4h": 31,
         "atr1d": 1.26,
         "c4h": {
           "nameKu": "ئەستێرەی دابەزین / ڕەتکردنەوەی سەرەوە",
