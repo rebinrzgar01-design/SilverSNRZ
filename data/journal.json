@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "lastSpot": 41.08,
-  "lastChecked": "2026-12-30 13:12 (سلێمانی)",
+  "lastSpot": 40.99,
+  "lastChecked": "2026-12-30 13:59 (سلێمانی)",
   "lastReportDate": "2026-12-30",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [
@@ -41,9 +41,11 @@
       "target": 41.86,
       "stopPrice": 41,
       "profitLabel": "+$12/kg",
-      "status": "PENDING",
+      "status": "CANCELLED",
       "hitTime": null,
-      "telegramMessageId": 13
+      "telegramMessageId": 13,
+      "cancelTime": "13:59",
+      "cancelPrice": 40.98
     }
   ],
   "weeklySignals": [
@@ -150,7 +152,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798625548212,
+    "fetchedAt": 1798628370981,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -171,8 +173,8 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-30 13:12",
-    "basis": -0.17,
+    "updatedAt": "2026-12-30 13:59",
+    "basis": -0.215,
     "newsBlocked": false,
     "daily": {
       "zones": [
@@ -213,11 +215,11 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi15": 22,
+        "rsi15": 30,
         "atr1h": 0.25,
         "c15m": {
-          "nameKu": "کاندڵی سووری بەهێز",
-          "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
+          "nameKu": "قوتدانی فرۆشیاران (Bear Engulf)",
+          "simpleKu": "کاندڵێکی سووری گەورە کڕیارانی پێشووی داپۆشی — کۆنفێرمەیشنێکی باشە بۆ فرۆشتن.",
           "bull": false,
           "bear": true
         },
@@ -225,7 +227,7 @@
           "nameKu": "کاندڵی سووری بەهێز",
           "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
           "bull": false,
-          "bear": true
+          "bear": false
         }
       }
     },
@@ -269,7 +271,7 @@
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
         "rsi1d": 35,
-        "rsi4h": 40,
+        "rsi4h": 39,
         "atr1d": 1.26,
         "c4h": {
           "nameKu": "شکاندنی بەهێزی سەرەوە (Breakout)",
