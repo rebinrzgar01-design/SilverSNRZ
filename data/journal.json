@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "lastSpot": 40.37,
-  "lastChecked": "2026-12-31 00:03 (سلێمانی)",
+  "lastSpot": 40.45,
+  "lastChecked": "2026-12-31 00:44 (سلێمانی)",
   "lastReportDate": "2026-12-31",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -158,7 +158,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798664624734,
+    "fetchedAt": 1798667089541,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -179,7 +179,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-31 00:03",
+    "updatedAt": "2026-12-31 00:44",
     "basis": 0,
     "newsBlocked": false,
     "daily": {
@@ -215,7 +215,7 @@
       ],
       "confirmation": {
         "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی پاڵپشتیدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
         "inZone": true
       },
       "candles": {
