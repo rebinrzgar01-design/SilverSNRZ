@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "lastSpot": 41.97,
-  "lastChecked": "2026-12-31 13:27 (سلێمانی)",
+  "lastSpot": 42,
+  "lastChecked": "2026-12-31 14:17 (سلێمانی)",
   "lastReportDate": "2026-12-31",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -158,7 +158,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798712865819,
+    "fetchedAt": 1798715834587,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -179,7 +179,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-31 13:27",
+    "updatedAt": "2026-12-31 14:17",
     "basis": 0,
     "newsBlocked": false,
     "daily": {
@@ -222,7 +222,7 @@
         "trendKu": "بەرەو سەرەوە ↗",
         "trendCode": "BULLISH",
         "rsi15": 50,
-        "atr1h": 0.38,
+        "atr1h": 0.4,
         "c15m": {
           "nameKu": "داتا بەس نییە",
           "simpleKu": "هێشتا داتای تەواو نییە.",
@@ -276,8 +276,8 @@
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 45,
-        "rsi4h": 50,
+        "rsi1d": 44,
+        "rsi4h": 47,
         "atr1d": 1.27,
         "c4h": {
           "nameKu": "پشتڕاستکردنەوەی سەوز",
