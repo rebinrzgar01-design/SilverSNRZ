@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "lastSpot": 40.56,
-  "lastChecked": "2026-12-31 05:24 (سلێمانی)",
+  "lastSpot": 41.65,
+  "lastChecked": "2026-12-31 06:21 (سلێمانی)",
   "lastReportDate": "2026-12-31",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -158,7 +158,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798683854474,
+    "fetchedAt": 1798687262825,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -179,7 +179,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-31 05:24",
+    "updatedAt": "2026-12-31 06:21",
     "basis": 0,
     "newsBlocked": false,
     "daily": {
@@ -188,22 +188,22 @@
           "price": 41.39,
           "low": 41.31,
           "high": 41.47,
-          "label": "V.R (Valid Resistance - SNRZ) (+3 بەهێزتر)",
-          "role": "RESISTANCE"
+          "label": "V.R (Valid Resistance - SNRZ) (+3 بەهێزتر) ↻ RBS",
+          "role": "SUPPORT"
         },
         {
           "price": 40.72,
           "low": 40.64,
           "high": 40.8,
-          "label": "V.S (Valid Support - SNRZ) (+1 بەهێزتر)",
-          "role": "RESISTANCE"
+          "label": "V.S (Valid Support - SNRZ) (+1 بەهێزتر) ↻ RBS",
+          "role": "SUPPORT"
         },
         {
           "price": 40.55,
           "low": 40.47,
           "high": 40.63,
-          "label": "پاڵپشتیی 1H (V.S)",
-          "role": "RESISTANCE"
+          "label": "پاڵپشتیی 1H (V.S) ↻ RBS",
+          "role": "SUPPORT"
         },
         {
           "price": 40.22,
@@ -214,15 +214,15 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT_CONFIRM",
-        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
-        "inZone": true
+        "verdict": "WAIT",
+        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
+        "inZone": false
       },
       "candles": {
-        "trendKu": "بەرەو خوارەوە ↘",
-        "trendCode": "BEARISH",
+        "trendKu": "بەرەو سەرەوە ↗",
+        "trendCode": "BULLISH",
         "rsi15": 50,
-        "atr1h": 0.32,
+        "atr1h": 0.41,
         "c15m": {
           "nameKu": "داتا بەس نییە",
           "simpleKu": "هێشتا داتای تەواو نییە.",
@@ -230,9 +230,9 @@
           "bear": false
         },
         "c1h": {
-          "nameKu": "کاندڵی بێلایان",
-          "simpleKu": "لەم کاندڵەدا هێزی کڕیار و فرۆشیار یەکسانە — باشترە چاوەڕێی کۆنفێرمەیشن بیت.",
-          "bull": false,
+          "nameKu": "چەکووش / ڕەتکردنەوەی خوارەوە",
+          "simpleKu": "فرۆشیاران نرخیان بردە خوارەوە بەڵام کڕیاران بە هێز گەڕاندییانەوە — هێزی گەڕانەوە بۆ سەرەوە.",
+          "bull": true,
           "bear": false
         }
       }
@@ -269,15 +269,15 @@
         }
       ],
       "confirmation": {
-        "verdict": "WAIT",
-        "verdictKu": "چاوەڕێی گەیشتن بە زۆن بە",
-        "inZone": false
+        "verdict": "WAIT_CONFIRM",
+        "verdictKu": "لە نزیک/ناو زۆنی بەرگریدایە — چاوەڕێی کۆنفێرمەیشنی کاندڵ بە",
+        "inZone": true
       },
       "candles": {
         "trendKu": "بەرەو خوارەوە ↘",
         "trendCode": "BEARISH",
-        "rsi1d": 38,
-        "rsi4h": 32,
+        "rsi1d": 43,
+        "rsi4h": 48,
         "atr1d": 1.27,
         "c4h": {
           "nameKu": "کاندڵی بێلایان",
