@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "lastSpot": 42.34,
-  "lastChecked": "2026-12-31 10:33 (سلێمانی)",
+  "lastSpot": 42.28,
+  "lastChecked": "2026-12-31 10:42 (سلێمانی)",
   "lastReportDate": "2026-12-31",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -179,7 +179,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-31 10:33",
+    "updatedAt": "2026-12-31 10:42",
     "basis": 0,
     "newsBlocked": false,
     "daily": {
