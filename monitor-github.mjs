@@ -495,6 +495,16 @@ export async function runMonitorCycle() {
 
   if (state.date !== today) {
     if (state.dailySignals.length > 0 || state.weeklySignals.length > 0) {
+      if (state.lastReportDate !== state.date) {
+        const prevRows = [
+          ...state.dailySignals.map(s => ({ ...s, date: state.date, group: "ڕۆژانە" })),
+          ...state.weeklySignals.map(s => ({ ...s, date: state.date, group: "هەفتانە" }))
+        ];
+        const prevSt = calcStats(prevRows);
+        await sendTelegramAlert(`📊 <b>ڕاپۆرتی کۆتایی ڕۆژ (${state.date})</b>\nسیگناڵ: <b>${prevSt.total}</b> | ✓ پێکرا: <b>${prevSt.hits}</b> | ✗ هەڵوەشاوە: <b>${prevSt.cancelled}</b> | ⏳ کراوە: <b>${prevSt.pending}</b> | Win Rate: <b>${prevSt.winRate}%</b>`);
+        await sendTelegramDocument(`silver-report-${state.date}.html`, buildReportHtml(`ڕاپۆرتی زیو — ${state.date}`, `دوایین نرخ: $${(state.lastSpot || 0).toFixed(2)}/oz`, prevRows, prevSt), `ڕاپۆرتی ڕۆژانەی ${state.date}`);
+        state.lastReportDate = state.date;
+      }
       state.prevArchive.unshift({ date: state.date, dailySignals: state.dailySignals, weeklySignals: state.weeklySignals });
       if (state.prevArchive.length > 30) state.prevArchive = state.prevArchive.slice(0, 30);
     }
@@ -709,7 +719,7 @@ export async function runMonitorCycle() {
   }
 
   // 4. Nightly 11:30 PM & Friday 11:45 PM Reports
-  if (((hourBaghdad === 23 && minBaghdad >= 15) || (hourBaghdad === 0 && minBaghdad <= 45)) && state.lastReportDate !== today) {
+  if (hourBaghdad === 23 && minBaghdad >= 30 && state.lastReportDate !== today) {
     const rows = [...state.dailySignals.map(s => ({ ...s, date: today, group: "ڕۆژانە" })), ...state.weeklySignals.map(s => ({ ...s, date: today, group: "هەفتانە" }))];
     const st = calcStats(rows);
     await sendTelegramAlert(`📊 <b>ڕاپۆرتی کۆتایی ڕۆژ (${today})</b>\nسیگناڵ: <b>${st.total}</b> | ✓ پێکرا: <b>${st.hits}</b> | ✗ هەڵوەشاوە: <b>${st.cancelled}</b> | ⏳ کراوە: <b>${st.pending}</b> | Win Rate: <b>${st.winRate}%</b>`);
