@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "lastSpot": 41.99,
-  "lastChecked": "2026-12-31 15:54 (سلێمانی)",
+  "lastSpot": 42.4,
+  "lastChecked": "2026-12-31 16:54 (سلێمانی)",
   "lastReportDate": "2026-12-31",
   "lastWeeklyReportDate": "2026-12-25",
   "dailySignals": [],
@@ -158,7 +158,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798721645075,
+    "fetchedAt": 1798725240176,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -179,7 +179,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2026-12-31 15:54",
+    "updatedAt": "2026-12-31 16:54",
     "basis": 0,
     "newsBlocked": false,
     "daily": {
@@ -233,7 +233,7 @@
           "nameKu": "کاندڵی سووری بەهێز",
           "simpleKu": "فشاری بەهێزی فرۆشیاران لەم کاندڵەدا دیارە.",
           "bull": false,
-          "bear": false
+          "bear": true
         }
       }
     },
